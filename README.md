@@ -2,7 +2,7 @@
 ### By: Ifemi
 Final Project for PHYS 763 (Qubit Tune-up and Programming): Can a machine learning model help identify and correct errors in single-qubit gate calibrations?
 
-##### Running Instructions
+### Running Instructions
 The following packages are used: numpy, h5py, and scikit-learn
 1. FinalProject.py
 - python3 FinalProject.py in terminal
